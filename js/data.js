@@ -62,7 +62,7 @@ window.PORTFOLIO = {
       "☕ 3 coffee/day minimum",
       "🌙 Night-owl coder",
       "🎮 Speedrunner at heart",
-      "🏏 Weekend cricketer",
+      "♟️ Chess Player",
       "📚 Reads sci-fi"
     ]
   },
@@ -73,9 +73,9 @@ window.PORTFOLIO = {
   socials: [
     { name: "GitHub", url: "https://github.com/harshiprajapati-tech", icon: "github" },
     { name: "LinkedIn", url: "https://www.linkedin.com/in/harshiprajapati/", icon: "linkedin" },
-    { name: "LeetCode", url: "https://leetcode.com/your-username", icon: "leetcode" },
+    { name: "LeetCode", url: "https://leetcode.com/u/x1KeGRfhZO/", icon: "leetcode" },
     { name: "X", url: "https://x.com/your-username", icon: "x" },
-    { name: "Instagram", url: "https://instagram.com/your-username", icon: "instagram" }
+    { name: "Instagram", url: "https://instagram.com/harxhii_xd", icon: "instagram" }
   ],
 
   /* ---------- 4. SECTION LABELS (rename or hide any section) ---------- */
@@ -262,22 +262,22 @@ window.PORTFOLIO = {
      status: "done" | "current" | "locked"                           */
   journey: [
     {
-      level: 1, title: "The Awakening", period: "Sem 1 · Aug–Dec 2024", status: "done",
-      boss: "Engineering Mathematics", sgpa: "8.4",
+      level: 1, title: "The Awakening", period: "Sem 1 · Aug–Dec 2026", status: "running",
+      boss: "Calculus", sgpa: "8.4",
       highlights: ["Wrote my first C program", "Joined the coding club", "Survived 8 AM labs"]
     },
     {
-      level: 2, title: "Tutorial Island", period: "Sem 2 · Jan–May 2025", status: "done",
+      level: 2, title: "Tutorial Island", period: "Sem 2 · Jan–May 2027", status: "waiting for it",
       boss: "Programming in C", sgpa: "8.9",
       highlights: ["Built the Arduino Smart Dustbin", "First hackathon (and first all-nighter)", "Learnt Git"]
     },
     {
-      level: 3, title: "The Data Dungeon", period: "Sem 3 · Aug–Dec 2025", status: "done",
+      level: 3, title: "The Data Dungeon", period: "Sem 3 · Aug–Dec 2027", status: "about to come",
       boss: "Data Structures", sgpa: "8.8",
       highlights: ["300+ DSA problems", "Tic-Tac-Toe AI", "NPTEL Java – Elite"]
     },
     {
-      level: 4, title: "Web Wilderness", period: "Sem 4 · Jan–May 2026", status: "current",
+      level: 4, title: "Web Wilderness", period: "Sem 4 · Jan–May 2028", status: "waiting for it",
       boss: "DBMS & OS", sgpa: "—",
       highlights: ["Shipping CampusQ", "Learning React", "Hunting a summer internship"]
     },
@@ -291,27 +291,27 @@ window.PORTFOLIO = {
      rarity: common | rare | epic | legendary  |  locked: true = goal not yet achieved */
   achievements: [
     {
-      title: "Smart India Hackathon", issuer: "Internal Round — Qualified", date: "Sep 2025", rarity: "legendary", icon: "🚀",
+      title: "Smart India Hackathon", issuer: "Internal Round — Qualified", date: "Sep 2026", rarity: "legendary", icon: "🚀",
       description: "Our team cleared the college-level round of SIH with a campus-safety app idea.", link: "https://example.com"
     },
     {
-      title: "NPTEL Java — Elite", issuer: "NPTEL · IIT Kharagpur", date: "Oct 2025", rarity: "epic", icon: "☕",
+      title: "NPTEL Java — Elite", issuer: "NPTEL · IIT Kharagpur", date: "Oct 2026", rarity: "epic", icon: "☕",
       description: "Scored 82% in the 12-week Programming in Java course.", link: "https://example.com"
     },
     {
-      title: "5★ Problem Solving", issuer: "HackerRank", date: "Jul 2025", rarity: "epic", icon: "⭐",
+      title: "5★ Problem Solving", issuer: "HackerRank", date: "Jul 2026", rarity: "epic", icon: "⭐",
       description: "Reached 5 stars in Problem Solving on HackerRank.", link: "https://example.com"
     },
     {
-      title: "Dept. Expo — 2nd Place", issuer: "Mechatronics Expo 2025", date: "Mar 2025", rarity: "rare", icon: "🥈",
+      title: "Dept. Expo — 2nd Place", issuer: "Mechatronics Expo 2026", date: "Mar 2025", rarity: "rare", icon: "🥈",
       description: "Smart Dustbin project secured 2nd place among 40 first-year teams.", link: ""
     },
     {
-      title: "Hacktoberfest Contributor", issuer: "DigitalOcean", date: "Oct 2025", rarity: "rare", icon: "🎃",
+      title: "Hacktoberfest Contributor", issuer: "DigitalOcean", date: "Oct 2026", rarity: "rare", icon: "🎃",
       description: "Merged 4 pull requests into open-source repositories.", link: "https://example.com"
     },
     {
-      title: "Python for Everybody", issuer: "Coursera", date: "Jun 2025", rarity: "common", icon: "🐍",
+      title: "Python for Everybody", issuer: "Coursera", date: "Jun 2026", rarity: "common", icon: "🐍",
       description: "Completed the 5-course Python specialisation.", link: "https://example.com"
     },
     {
@@ -327,19 +327,19 @@ window.PORTFOLIO = {
   /* ---------- 12. GUILDS / CLUBS / EXTRA-CURRICULAR ---------- */
   guilds: [
     {
-      name: "Coding Club", role: "Core Member · Event Lead", period: "2024 – Present", icon: "💻",
+      name: "Coding Club", role: "Core Member · Event Lead", period: "2026 – Present", icon: "💻",
       description: "Organised 2 coding contests for 300+ juniors and run weekly DSA sessions."
     },
     {
-      name: "Google Developer Group on Campus", role: "Web Team Member", period: "2025 – Present", icon: "🌈",
+      name: "Google Developer Group on Campus", role: "Web Team Member", period: "2026 – Present", icon: "🌈",
       description: "Helped build the club website and hosted a Git & GitHub workshop."
     },
     {
-      name: "TechFest — Tech Team", role: "Volunteer", period: "Feb 2025", icon: "🎪",
+      name: "TechFest — Tech Team", role: "Volunteer", period: "Aug 2026", icon: "🎪",
       description: "Managed registrations portal and on-ground tech support for 2,000+ attendees."
     },
     {
-      name: "NSS", role: "Volunteer", period: "2024 – 2025", icon: "🌱",
+      name: "NSS", role: "Volunteer", period: "2026 – 2027", icon: "🌱",
       description: "Taught basic computer skills to school students in a nearby village."
     }
   ],
@@ -349,12 +349,12 @@ window.PORTFOLIO = {
     heading: "Ready Player Two?",
     message: "I'm currently looking for summer internships, open-source mentorships and hackathon teammates. My inbox is always open — I reply faster than my code compiles.",
     formAction: "",       // Optional: paste a Formspree URL (https://formspree.io/f/xxxx). Empty = opens email app.
-    phone: ""             // Optional: "+91 98xxxxxx10" — leave empty to hide
+    phone: ""             // Optional: "+91 7459812626" — leave empty to hide
   },
 
   /* ---------- 14. FOOTER ---------- */
   footer: {
-    note: "Built with HTML, CSS, JS & way too much chai.",
+    note: "Built with HTML, CSS, JS & way too much coffee.",
     year: "2026"
   }
 };
